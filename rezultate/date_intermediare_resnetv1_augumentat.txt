@@ -1,0 +1,22 @@
+Epoch 1/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 407s 1s/step - accuracy: 0.5812 - loss: 1.0719 - val_accuracy: 0.6058 - val_loss: 1.5233
+Epoch 2/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 391s 1s/step - accuracy: 0.6734 - loss: 0.7190 - val_accuracy: 0.7867 - val_loss: 0.7089
+Epoch 3/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 366s 976ms/step - accuracy: 0.7359 - loss: 0.6023 - val_accuracy: 0.7521 - val_loss: 0.8824
+Epoch 4/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 366s 976ms/step - accuracy: 0.7859 - loss: 0.5043 - val_accuracy: 0.8252 - val_loss: 0.5944
+Epoch 5/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 369s 985ms/step - accuracy: 0.8401 - loss: 0.3858 - val_accuracy: 0.8335 - val_loss: 0.7826
+Epoch 6/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 383s 1s/step - accuracy: 0.8782 - loss: 0.3167 - val_accuracy: 0.9060 - val_loss: 0.4709
+Epoch 7/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 383s 1s/step - accuracy: 0.9279 - loss: 0.1991 - val_accuracy: 0.7981 - val_loss: 1.0365
+Epoch 8/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 364s 972ms/step - accuracy: 0.9439 - loss: 0.1579 - val_accuracy: 0.8268 - val_loss: 0.7753
+Epoch 9/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 373s 994ms/step - accuracy: 0.9588 - loss: 0.1203 - val_accuracy: 0.8545 - val_loss: 0.6501
+Epoch 10/10
+375/375 ━━━━━━━━━━━━━━━━━━━━ 382s 1s/step - accuracy: 0.9647 - loss: 0.0966 - val_accuracy: 0.8253 - val_loss: 1.0114
+Train acc: 96.47 | Val acc: 82.53
+Posibil overfitting.

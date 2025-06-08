@@ -1,0 +1,5 @@
+40/40 ━━━━━━━━━━━━━━━━━━━━ 16s 368ms/step
+Hybrid model - Test Accuracy: 95.47%
+Precizia: 0.9647
+Recall: 0.9661
+F1 Score: 0.9653

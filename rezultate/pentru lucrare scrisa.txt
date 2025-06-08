@@ -1,0 +1,101 @@
+modele:
+customv1
+resnetv1
+customv2
+resnetv2
+customv1 augumentat
+resnetv1 augumentat
+voting soft/hard din customv1 aug si resnetv1 aug
+resnetv1 augumentat + xgboost
+
+metrici:
+acuratete, precizie, recall, f1 score
+
+alte concepte:
+optimizator adam
+matrice de confuzii
+early stoping, best weights, callbacks, monitor
+evitare overfitting
+normalizari
+tehnici de esantionare
+dropout
+inghetare straturi
+fine tuning
+grafice loss
+grafice acuratete
+date kaggle mri
+augumentari mri
+epoci (+ de ce alegere numar)
+batch (+ de ce Alegere numar)
+in sine parametrii si hiperparametrii
+curba rog etc(mai cauta in alte lucrari)
+verificare extra overfitting cu if final_train_acc - final_val_acc > 0.10:
+informatii intermediare in consola
+incredere preziceri in functionalitate
+metrici
+model custom
+model pre antrenat
+greutati
+esemble cu voting si stacking
+comparatie stacking si boosting
+train si validare 80 20 pe faza 1
+train si validare pe faza 2 (train pe augumentate, validare pe set kaggle nevalidat)
+functii activare : relu, softmax
+concept history
+concept features/labels
+random state = 42
+loss='sparse_categorical_crossentropy'
+learning rate
+heatmap
+model hybrid
+transfer learning
+    eval_metric='mlogloss',
+
+
+invata si explica unde e cazul + eventuale legaturi cu concepte:
+    y_pred = np.argmax(model.predict(X_test), axis=1)
+    loss, accuracy = model.evaluate(X_test, y_test, verbose=0)
+    precision = precision_score(y_test, y_pred, average='macro')
+    file_names = np.random.choice(file_names, min(max_images_per_class, len(file_names)), replace=False)
+    base_model = model(weights="imagenet", include_top=False, input_shape=input_shape)
+    X_train, X_val, y_train, y_val = train_test_split(images, labels, test_size=0.2, random_state=42)
+    resnet_model = pretrained_model(ResNet50, (IMAGE_SIZE[0], IMAGE_SIZE[1], 3), len(class_names))
+    eval_metric='mlogloss',
+
+    images, labels, test_size=0.2, random_state=42, stratify=labels
+
+
+
+
+
+
+
+
+
+explica 	straturi + sequential,
+ 	tehnica,
+	experiment,
+	diagrame proces complet
+	faze proiect,
+	fa tabele cu rezultate,
+	in sine functii folosite,
+	formule calcul metrici,
+	explica curbe, grafice,
+	date imagini (format etc rgm rezolutie)
+
+
+tehnologii ml:
+tenserflow
+keras
+opencv(cv2)
+numpy
+sklearn
+matplotlib
+seaborn
+pandas
+
+tehnologii site:
+todo
+
+todo: diagrame
+VERIFICA INFORMATII CURS GOOGLE CRASH SI VEZI CE MAI GASESTI UTIL + ALTE LUCRARI
